@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Namsan Strategic Advisors for pharmaceutical consulting excellence">
+    <title>Contact Us - Namsan Strategic Advisors</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sticky Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Namsan Strategic Advisors">
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                        <li><a href="success-stories.html" data-i18n="nav.success">Success Stories</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                        <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="language-selector">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ko">KO</button>
+                        <button class="lang-btn" data-lang="zh">中文</button>
+                        <button class="lang-btn" data-lang="ja">日本語</button>
+                    </div>
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title" data-i18n="contactPage.hero.title">Let's Start Your Success Story</h1>
+            <p class="page-subtitle" data-i18n="contactPage.hero.subtitle">Schedule a confidential consultation to explore how we can accelerate your Korean market objectives</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 data-i18n="contactPage.form.title">Get In Touch</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName" data-i18n="contactPage.form.firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName" data-i18n="contactPage.form.lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" data-i18n="contactPage.form.email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" data-i18n="contactPage.form.company">Company</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" data-i18n="contactPage.form.phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="interest" data-i18n="contactPage.form.interest">Area of Interest *</label>
+                            <select id="interest" name="interest" required>
+                                <option value="" data-i18n="contactPage.form.selectOption">-- Please Select --</option>
+                                <option value="market-entry" data-i18n="contactPage.form.option1">Market Entry & Local Operations</option>
+                                <option value="market-access" data-i18n="contactPage.form.option2">Market Access & P&R</option>
+                                <option value="commercial" data-i18n="contactPage.form.option3">Commercial & Launch Excellence</option>
+                                <option value="bd-lcm" data-i18n="contactPage.form.option4">Strategic BD & LCM</option>
+                                <option value="general" data-i18n="contactPage.form.option5">General Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-i18n="contactPage.form.message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" data-i18n="contactPage.form.submit">
+                            <span class="btn-text">Submit Inquiry</span>
+                            <span class="btn-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i> Sending...
+                            </span>
+                        </button>
+                        
+                        <div class="form-message" style="display: none;"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info-container">
+                    <div class="contact-info-card">
+                        <h3 data-i18n="contactPage.info.title">Contact Information</h3>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-i18n="contactPage.info.emailTitle">Email</h4>
+                                <a href="mailto:lasvegas0310@gmail.com">lasvegas0310@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-i18n="contactPage.info.phoneTitle">Phone</h4>
+                                <p><a href="tel:+82-10-8722-4624">+82-10-8722-4624</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-i18n="contactPage.info.locationTitle">Location</h4>
+                                <p data-i18n="contactPage.info.location">Seoul, Korea</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-i18n="contactPage.info.hoursTitle">Business Hours</h4>
+                                <p data-i18n="contactPage.info.hours">Monday - Friday: 9:00 AM - 6:00 PM KST</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta-card">
+                        <h3 data-i18n="contactPage.urgent.title">Need Immediate Assistance?</h3>
+                        <p data-i18n="contactPage.urgent.desc">For urgent matters or to schedule a consultation directly, please call us during business hours.</p>
+                        <a href="tel:+82-10-8722-4624" class="btn btn-secondary" data-i18n="contactPage.urgent.button">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Work With Us -->
+    <section class="why-contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contactPage.why.title">Why Partner With Us</h2>
+            </div>
+            <div class="why-contact-grid">
+                <div class="why-contact-card">
+                    <i class="fas fa-user-lock"></i>
+                    <h3 data-i18n="contactPage.why.card1.title">Confidential</h3>
+                    <p data-i18n="contactPage.why.card1.desc">All inquiries treated with strict confidentiality</p>
+                </div>
+                <div class="why-contact-card">
+                    <i class="fas fa-comments"></i>
+                    <h3 data-i18n="contactPage.why.card2.title">Responsive</h3>
+                    <p data-i18n="contactPage.why.card2.desc">We respond within 24 hours on business days</p>
+                </div>
+                <div class="why-contact-card">
+                    <i class="fas fa-award"></i>
+                    <h3 data-i18n="contactPage.why.card3.title">Proven Track Record</h3>
+                    <p data-i18n="contactPage.why.card3.desc">20+ years of documented pharmaceutical success</p>
+                </div>
+                <div class="why-contact-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-i18n="contactPage.why.card4.title">Partnership Approach</h3>
+                    <p data-i18n="contactPage.why.card4.desc">We become an extension of your team</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <img src="images/logo.png" alt="Namsan Strategic Advisors" class="footer-logo">
+                    <p class="footer-tagline" data-i18n="footer.tagline">Strategic excellence in pharmaceutical consulting</p>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quick.title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html" data-i18n="footer.quick.services">Services</a></li>
+                        <li><a href="success-stories.html" data-i18n="footer.quick.success">Success Stories</a></li>
+                        <li><a href="about.html" data-i18n="footer.quick.about">About Us</a></li>
+                        <li><a href="contact.html" data-i18n="footer.quick.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.expertise.title">Expertise</h4>
+                    <ul class="footer-links">
+                        <li data-i18n="footer.expertise.oncology">Oncology</li>
+                        <li data-i18n="footer.expertise.cardiology">Cardiology</li>
+                        <li data-i18n="footer.expertise.hepatology">Hepatology</li>
+                        <li data-i18n="footer.expertise.gynecology">Gynecology</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact.title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:lasvegas0310@gmail.com">lasvegas0310@gmail.com</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+82-10-8722-4624">+82-10-8722-4624</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Seoul, Korea</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Namsan Strategic Advisors. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
